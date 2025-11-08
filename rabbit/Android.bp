@@ -1,0 +1,4 @@
+// Empty umbrella to keep soong happy if needed. Real modules live in subdirs.
+package {
+    default_visibility: ["//visibility:public"],
+}

@@ -1,0 +1,7 @@
+<permissions>
+    <!-- Use your actual launcher package name here -->
+    <privapp-permissions package="com.android.car.carlauncher">
+        <permission name="android.permission.STATUS_BAR" />
+        <permission name="android.permission.SET_WALLPAPER" />
+    </privapp-permissions>
+</permissions>

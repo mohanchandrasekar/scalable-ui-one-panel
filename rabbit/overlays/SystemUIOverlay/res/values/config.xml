@@ -1,0 +1,4 @@
+<resources>
+    <!-- Example tweak -->
+    <bool name="config_statusBarShowClock">true</bool>
+</resources>
