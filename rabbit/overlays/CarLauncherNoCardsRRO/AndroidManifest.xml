@@ -1,0 +1,11 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="vendor.rabbit.carlauncher.nocards.rro">
+
+    <application android:hasCode="false" />
+
+    <overlay
+        android:targetPackage="com.android.car.carlauncher"
+        android:targetName="CarLauncherOverlayable"
+        android:isStatic="true"
+        android:priority="1000"/>
+</manifest>

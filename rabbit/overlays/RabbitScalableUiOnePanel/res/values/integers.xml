@@ -1,0 +1,3 @@
+<resources>
+    <integer name="app_panel_layer">10</integer>
+</resources>

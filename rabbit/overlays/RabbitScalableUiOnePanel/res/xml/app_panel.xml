@@ -1,0 +1,21 @@
+<Panel
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    id="app_panel"
+    defaultVariant="@id/opened"
+    role="@array/nav_components"
+    displayId="0">
+
+    <Variant id="@+id/base">
+        <Layer layer="@integer/app_panel_layer"/>
+        <Alpha alpha="1.0"/>
+    </Variant>
+
+    <Variant id="@+id/opened" parent="@id/base">
+        <Visibility isVisible="true"/>
+        <!-- Full-screen single panel -->
+        <Bounds left="0" top="0" width="100%" height="100%"/>
+        <SafeBounds left="@dimen/caption_bar_left"
+                    top="@dimen/top_bar_bottom"
+                    right="100%" bottom="100%"/>
+    </Variant>
+</Panel>

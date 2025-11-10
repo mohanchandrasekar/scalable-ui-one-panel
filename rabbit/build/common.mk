@@ -4,7 +4,10 @@ PRODUCT_SOONG_NAMESPACES += vendor/rabbit
 # Packages we ship on /vendor
 PRODUCT_PACKAGES += \
     CarLauncher \
-    SystemUIOverlay
+    CarLauncherNoCardsRRO \
+    SystemUIOverlay \
+    RabbitScalableUiOnePanel \
+    CarLauncherNoCardsRRO \
     
 # Emulator configuration
 PRODUCT_COPY_FILES += \

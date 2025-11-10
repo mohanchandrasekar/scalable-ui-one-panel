@@ -1,0 +1,5 @@
+<resources>
+    <dimen name="corner_radius">24dp</dimen>
+    <dimen name="top_bar_bottom">88dp</dimen>
+    <dimen name="caption_bar_left">0dp</dimen>
+</resources>

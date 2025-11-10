@@ -1,0 +1,6 @@
+<resources>
+    <!-- Remove all HomeCardModules (e.g., media) from CarLauncher -->
+    <string-array name="config_homeCardModuleClasses">
+        <!-- Intentionally left empty -->
+    </string-array>
+</resources>

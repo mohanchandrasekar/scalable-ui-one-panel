@@ -1,0 +1,19 @@
+<resources>
+    <bool name="config_enableScalableUI">true</bool>
+    <bool name="config_enableClearBackStack">false</bool>
+    <string name="system_bar_app_drawer_intent" translatable="false">intent:#Intent;action=com.android.car.carlauncher.ACTION_APP_GRID;package=com.android.car.carlauncher;launchFlags=0x24000000;end</string>
+    <!-- Load just one panel -->
+    <array name="window_states">
+        <item>@xml/app_panel</item>
+    </array>
+
+    <!-- Map panel id to activity: panelId;package/.Activity -->
+    <string-array name="config_default_activities">
+        <item>app_panel;com.android.car.carlauncher/.AppGridActivity</item>
+    </string-array>
+
+    <!-- Legacy fallback some branches still read -->
+    <string name="config_default_app_activity" translatable="false">
+        com.android.car.carlauncher/.AppGridActivity
+    </string>
+</resources>

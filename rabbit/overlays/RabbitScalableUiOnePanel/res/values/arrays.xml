@@ -1,0 +1,6 @@
+<resources>
+    <!-- Role group for the single panel -->
+    <string-array name="nav_components">
+        <item>app_panel</item>
+    </string-array>
+</resources>
