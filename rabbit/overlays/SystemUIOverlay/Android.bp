@@ -1,7 +1,0 @@
-runtime_resource_overlay {
-    name: "SystemUIOverlay",
-    resource_dirs: ["res"],
-    certificate: "platform",
-    vendor: true,
-}
-

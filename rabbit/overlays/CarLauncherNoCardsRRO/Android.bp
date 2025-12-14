@@ -1,7 +1,0 @@
-runtime_resource_overlay {
-    name: "CarLauncherNoCardsRRO",
-    manifest: "AndroidManifest.xml",   // keep, since you set targetPackage + priority
-    resource_dirs: ["res"],
-    product_specific: true,            // lives in product partition
-    sdk_version: "current",
-}
